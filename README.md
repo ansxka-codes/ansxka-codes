@@ -1,62 +1,21 @@
-# Hey, I'm Anshika! 👋
+# Hey there! 👋
 
-🎓 Second-year Computer Science undergraduate at **IIIT Pune**.
+I'm Anshika, a Computer Science undergraduate at IIIT Pune, India.
 
-💡 I believe code doesn't have to be boring! I love mixing **logic, creativity, and a little fun** to build things that are not just functional but also interesting.
+I don't like boring coding project hence i mix everything with creativity and fun.
 
-I'm curious about how technology works behind the scenes and enjoy turning random ideas into something real.
+I'm currently exploring AI/ML, full-stack development, and pretty much anything that makes me curious enough to start experimenting.
 
-### 💻 What interests me
+My tech stack includes C++, Python, JavaScript, React, Node.js, PostgreSQL, and a little bit of NumPy, Pandas & Matplotlib.
 
-- 🤖 Artificial Intelligence & Machine Learning
-- 🧠 Deep Learning and intelligent applications
-- 🌐 Full-Stack Web Development
-- 📊 Data Structures & Algorithms
-- 🎨 Building creative and fun projects
+I've built a Titanic EDA project and I'm currently working on **[MEMEify it](https://github.com/ansxka-codes/MEMEify-it)**, a meme discovery and creation platform.
 
-### 🛠️ Tech Stack
+I've also been a finalist at the Thinking Machine Hackathon and part of my college's internal SIH team for two consecutive years.
 
-**Languages**
-- C++
-- Python
-- JavaScript
-
-**Libraries & Frameworks**
-- NumPy
-- Pandas
-- Matplotlib
-- React.js
-- Node.js
-- Express.js
-
-**Databases & Tools**
-- PostgreSQL
-- Git & GitHub
-- VS Code
-- Jupyter Notebook
-
-### 🚀 Projects & What I'm Working On
-
-- 🎭 **[MEMEify it](https://github.com/ansxka-codes/MEMEify-it)** – Building a full-stack meme discovery and creation platform using React, Node.js, Express and PostgreSQL.
-- 🚢 **Titanic EDA** – Explored the Titanic dataset using Python, Pandas, NumPy and Matplotlib to understand patterns, analyze passenger data, and uncover insights through exploratory data analysis.
-- 🤖 Exploring Machine Learning through hands-on projects.
-- 🧩 Strengthening my problem-solving skills through DSA and competitive programming.
-
-### 🏆 A Little About My Journey
-
-- Selected for the internal Smart India Hackathon (SIH) team in two consecutive years.
-- Finalist at the Thinking Machine Hackathon.
-- Participated in line follower robotics competitions at Mindspark (COEP) and Cognizance (IIT Roorkee).
-
-### 🌱 Currently Learning
-
-Machine Learning | Deep Learning | LangChain | Full-Stack Development | DSA
-
-### 📫 Let's Connect!
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/anshika-agarwal-69a12238b/)
-- 🐙 [GitHub](https://github.com/ansxka-codes)
-
----
-
-✨ *Writing code is logical. Making it interesting is an art.*
+### Fun Facts ✨
+- I love turning late night ideas into actual projects
+- My whole personality is based on code , caffeine and cats.
+- Chose Computer Science for the love of it, not the job market.
+- I really hate when someone says "AI can do this".
+  
+If you want to find me elsewhere, here's my [LinkedIn](https://www.linkedin.com/in/anshika-agarwal-69a12238b/).
